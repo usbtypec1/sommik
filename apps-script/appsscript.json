@@ -1,0 +1,8 @@
+{
+  "timeZone": "Asia/Bishkek",
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "dependencies": {
+    "enabledAdvancedServices": [{ "userSymbol": "Sheets", "version": "v4", "serviceId": "sheets" }]
+  }
+}

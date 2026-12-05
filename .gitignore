@@ -1,0 +1,14 @@
+node_modules/
+.tgcloud/
+.clasp.json
+.env*
+*.csv
+*.xlsx
+__pycache__/
+!.env.example
+/build/
+/PLAN.md
+/PROMPT.md
+*.log
+.DS_Store
+.clasprc.json

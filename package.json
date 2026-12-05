@@ -1,0 +1,16 @@
+{
+  "name": "expense-tracker",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "sommik": "node tools/sommik.js"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "0.2.0",
+    "csv-parse": "7.0.3"
+  }
+}
